@@ -7,4 +7,8 @@ redirect_from:
   - /about.html
 ---
 
-Welcome, I'm Ze Xu(徐泽), now doing my PhD at the University of Konstanz.
+Welcome, I'm Ze Xu (徐泽), a PhD student at the University of Konstanz working on interfacial fluid dynamics and droplet physics.
+
+**Quick links:** [Research]({{ "/research/" | relative_url }}) · [Publications]({{ "/publications/" | relative_url }}) · [CV]({{ "/cv/" | relative_url }}) · [Talks]({{ "/talks/" | relative_url }}) · [Google Scholar]({{ site.author.googlescholar }}) · [ORCID]({{ site.author.orcid }})
+
+Contact: <{{ site.author.email }}>

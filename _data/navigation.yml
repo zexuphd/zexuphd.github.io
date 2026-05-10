@@ -9,7 +9,7 @@
 
 main:
   - title: "Research"
-    url: /cv/
+    url: /research/
     
   - title: "Publications"
     url: /publications/
@@ -18,10 +18,10 @@ main:
     url: /teaching/
 
   - title: "CV"
-    url: /cv-json/    
+    url: /cv/    
     
-  - title: "Blogs"
-    url: /year-archive/
+  # - title: "Blogs"
+  #   url: /year-archive/
     
   - title: "Links"
     url: /year-archive/
