@@ -44,7 +44,7 @@ This non-equilibrium balance between Marangoni forces (contraction) and capillar
 **Papers:**
 [PNAS 2026](https://doi.org/10.1073/pnas.2519761122) ·
 Vapor-mediated droplet interactions on micropatterned surfaces (in preparation)·
-Droplet propulsion by vapor gradients (in preparation)·
+Droplet propulsion under vapor gradients (in preparation)·
 Marangoni contraction on flat and textured surfaces: insights from lubrication theory (in preparation)
 
 ## Dropwise condensation on functional surfaces

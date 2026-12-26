@@ -15,6 +15,7 @@ author_profile: true
 
 1. R. Saiseau, <u>Z. Xu</u>, & S. Karpitschka, Marangoni contraction on flat and textured surfaces: Insights from lubrication theory, *in preparation*.
 2. <u>Z. Xu</u>, R. Saiseau, & S. Karpitschka, Vapor-mediated droplet interactions on micropatterned surfaces, *in preparation*.
+3. Droplet propulsion under vapor gradients, *in preparation*.
 
 ### 2026
 
